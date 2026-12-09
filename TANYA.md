@@ -16,10 +16,19 @@ lamss b --test
 ```
 Note: Make sure you're only using Goby 3.9
 
+## Starting the Program
+
+```
+cd lamss3
+./init.sh
+```
+
 ## Start and Stop a Mission
 
 Start a mission:
 ```
+lamss toolbox activate <required toolbox name>
+lamss build (include the link the HydroMAN repo if needed for this build)
 lamss mission sim <mission name>
 ```
 
@@ -30,12 +39,14 @@ lamss mission stop <mission name>
 
 ## Use the GUI
 
-```
-lamss toolbox activate gui
-```
-
 If it's the first time, install the dependencies:
 ```
 lamss dep install
 ```
 
+Activate the GUI:
+```
+lamss toolbox activate gui
+```
+
+Then start the mission.
